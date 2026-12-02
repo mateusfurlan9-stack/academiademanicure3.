@@ -1,0 +1,9 @@
+ACADEMIA DA MANICURE
+
+Extraia o ZIP e abra a pasta no VS Code.
+Instale o Node.js LTS. Execute npm install e npm run dev.
+Para publicar: npm run build e publique a pasta dist.
+A pasta dist já contém esta versão pronta.
+Código editável: src. Imagens: public/media.
+
+Alongamento e Manicure possuem o botão Valores e formas de pagamento, com página interna e voucher de R$ 100 pelo WhatsApp.
